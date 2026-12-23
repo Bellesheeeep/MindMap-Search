@@ -1,0 +1,11 @@
+CREATE CONSTRAINT document_id_unique IF NOT EXISTS
+FOR (d:Document)
+REQUIRE d.id IS UNIQUE;
+
+CREATE CONSTRAINT concept_id_unique IF NOT EXISTS
+FOR (c:Concept)
+REQUIRE c.id IS UNIQUE;
+
+CREATE CONSTRAINT source_id_unique IF NOT EXISTS
+FOR (s:Source)
+REQUIRE s.id IS UNIQUE;
